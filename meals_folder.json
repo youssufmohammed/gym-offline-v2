@@ -1,0 +1,42 @@
+{
+  "version": "2.0",
+  "note": "Replace or append items from your meals folder here.",
+  "meals": [
+    {
+      "id": "m1",
+      "name": "شوفان بالحليب والموز",
+      "category": "bulk",
+      "calories": 520,
+      "protein": 22,
+      "carbs": 74,
+      "fats": 14
+    },
+    {
+      "id": "m2",
+      "name": "صدور دجاج مشوية + أرز بسمتي",
+      "category": "balanced",
+      "calories": 610,
+      "protein": 52,
+      "carbs": 68,
+      "fats": 11
+    },
+    {
+      "id": "m3",
+      "name": "تونة بالليمون + سلطة خضراء",
+      "category": "cut",
+      "calories": 340,
+      "protein": 40,
+      "carbs": 14,
+      "fats": 12
+    },
+    {
+      "id": "m4",
+      "name": "زبادي يوناني + عسل + مكسرات",
+      "category": "bulk",
+      "calories": 430,
+      "protein": 24,
+      "carbs": 38,
+      "fats": 20
+    }
+  ]
+}
